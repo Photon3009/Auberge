@@ -89,7 +89,7 @@ class _StatisticsScreenState extends State<StatisticsScreen> {
                   ),
                   SfCartesianChart(
                     primaryXAxis: CategoryAxis(),
-                    series: <ChartSeries>[
+                    series: <CartesianSeries>[
                       ColumnSeries<_DataPoint, String>(
                         dataSource: _chartData,
                         xValueMapper: (_DataPoint data, _) => data.date,
